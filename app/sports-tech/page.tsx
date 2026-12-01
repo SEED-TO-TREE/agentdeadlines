@@ -9,12 +9,5 @@ export const metadata: Metadata = {
 };
 
 export default function SportsTech() {
-  return (
-    <SectionPage
-      section="sports"
-      heading="Sports Tech Deadlines"
-      intro="{count} upcoming deadlines for sports tech and wearable builders: startup competitions, accelerators, and paper deadlines at sports-science, biomechanics and ubiquitous-computing venues."
-      showEstimatedHint
-    />
-  );
+  return <SectionPage section="sports" />;
 }

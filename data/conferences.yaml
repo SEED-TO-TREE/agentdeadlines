@@ -113,7 +113,7 @@
   title: "ICML 2027"
   full_name: "International Conference on Machine Learning 2027"
   organizer: "IMLS"
-  url: "https://icml.cc/"
+  url: "https://icml.cc/Conferences/2027/Dates"
   deadline: "2027-01-22 23:59"
   timezone: "AoE"
   start_date: "2027-07-31"
@@ -124,8 +124,7 @@
   platform: "openreview"
   tags:
     - ML
-  estimated: true
-  note: "Abstract ~Jan 16. CFP not yet published; dates projected from ICML 2026. Rio de Janeiro, Brazil."
+  note: "Abstract deadline Jan 14 AoE; submissions open Jan 8. New cap of 20 submissions per author. Rio de Janeiro, Brazil."
 
 - id: colt-2027
   title: "COLT 2027"
@@ -219,10 +218,10 @@
   title: "IROS 2027"
   full_name: "IEEE/RSJ International Conference on Intelligent Robots and Systems 2027"
   organizer: "IEEE RAS & RSJ"
-  url: "https://www.ieee-ras.org/conferences-workshops/fully-sponsored/iros"
+  url: "https://2027.ieee-iros.org/"
   deadline: "2027-03-01 23:59"
   timezone: "US/Pacific"
-  start_date: "2027-09-26"
+  start_date: "2027-09-27"
   end_date: "2027-10-01"
   categories:
     - robotics
@@ -230,8 +229,7 @@
   platform: "independent"
   tags:
     - robotics
-  estimated: true
-  note: "Draft deadline per IEEE RAS; official site not live yet. Florence, Italy."
+  note: "Mar 1 per the IEEE RAS event page; cutoff time and timezone not published yet. Florence, Italy."
 
 - id: iccv-2027
   title: "ICCV 2027"
@@ -284,3 +282,375 @@
     - deep-learning
   estimated: true
   note: "Abstract ~May 14. CFP not out; projected from previous cycle."
+
+- id: pakdd-2027
+  title: "PAKDD 2027"
+  full_name: "31st Pacific-Asia Conference on Knowledge Discovery and Data Mining"
+  organizer: "PAKDD"
+  url: "https://www.pakdd2027.org/"
+  deadline: "2026-12-04 23:59"
+  timezone: "AoE"
+  start_date: "2027-06-29"
+  end_date: "2027-07-02"
+  categories:
+    - data-mining
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - data-mining
+    - agentic-AI
+  note: "Includes a special track on large language models and agentic AI. Wellington, New Zealand."
+
+- id: cpal-2027
+  title: "CPAL 2027"
+  full_name: "Conference on Parsimony and Learning 2027"
+  organizer: "CPAL"
+  url: "https://cpal.cc/"
+  deadline: "2026-12-05 23:59"
+  timezone: "AoE"
+  start_date: "2027-03-23"
+  end_date: "2027-03-26"
+  categories:
+    - ml
+  format: "in-person"
+  platform: "openreview"
+  tags:
+    - sparsity
+    - low-dimensional
+  note: "Proceedings track. Recent Spotlight track is due Jan 18, 2027. Tokyo, Japan."
+
+- id: aamas-2027-aaai-fast-track
+  title: "AAMAS 2027 (AAAI Fast Track)"
+  full_name: "26th International Conference on Autonomous Agents and Multiagent Systems — AAAI Fast Track"
+  organizer: "IFAAMAS"
+  url: "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-aaai-fast-track/"
+  deadline: "2026-12-11 23:59"
+  timezone: "AoE"
+  start_date: "2027-05-03"
+  end_date: "2027-05-07"
+  categories:
+    - ai
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - agents
+    - multi-agent
+  note: "Resubmissions from the AAAI-27 main technical track only; the regular AAMAS deadline was Oct 8. Hanoi, Vietnam."
+
+- id: icaps-2027
+  title: "ICAPS 2027"
+  full_name: "37th International Conference on Automated Planning and Scheduling"
+  organizer: "ICAPS"
+  url: "https://icaps27.icaps-conference.org/"
+  deadline: "2026-12-14 23:59"
+  timezone: "AoE"
+  start_date: "2027-06-27"
+  end_date: "2027-07-02"
+  categories:
+    - ai
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - planning
+    - scheduling
+  note: "Abstracts due Dec 7; notification Feb 26. Columbia, SC, USA."
+
+- id: eswc-2027
+  title: "ESWC 2027"
+  full_name: "24th European Semantic Web Conference"
+  organizer: "ESWC"
+  url: "https://2027.eswc-conferences.org/"
+  deadline: "2026-12-17 23:59"
+  timezone: "AoE"
+  start_date: "2027-05-23"
+  end_date: "2027-05-27"
+  categories:
+    - ai
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - knowledge-graphs
+    - semantic-web
+  note: "Research track; abstracts due Dec 10, rebuttal Jan 26-29. Limassol, Cyprus."
+
+- id: naacl-2027-commitment
+  title: "NAACL 2027 (ARR commitment)"
+  full_name: "2027 Annual Conference of the Nations of the Americas Chapter of the ACL — ARR Commitment"
+  organizer: "ACL"
+  url: "https://2027.naacl.org/"
+  deadline: "2026-12-23 23:59"
+  timezone: "AoE"
+  start_date: "2027-06-01"
+  end_date: "2027-06-05"
+  categories:
+    - nlp
+  format: "in-person"
+  platform: "openreview"
+  tags:
+    - NLP
+    - ARR
+  note: "Commitment deadline for papers that already have ARR reviews and meta-reviews; no new submissions. San Francisco, USA."
+
+- id: icwsm-2027
+  title: "ICWSM 2027"
+  full_name: "21st International AAAI Conference on Web and Social Media"
+  organizer: "AAAI"
+  url: "https://www.icwsm.org/2027/"
+  deadline: "2027-01-15 23:59"
+  timezone: "AoE"
+  categories:
+    - data-mining
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - social-media
+    - computational-social-science
+  note: "Third full-paper deadline of the 2027 cycle. Edinburgh, Scotland."
+
+- id: gecco-2027
+  title: "GECCO 2027"
+  full_name: "Genetic and Evolutionary Computation Conference 2027"
+  organizer: "ACM SIGEVO"
+  url: "https://gecco-2027.sigevo.org/HomePage"
+  deadline: "2027-01-25 23:59"
+  timezone: "AoE"
+  start_date: "2027-07-12"
+  end_date: "2027-07-16"
+  categories:
+    - ai
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - evolutionary-computation
+    - optimization
+  note: "Abstracts due Jan 18. Kraków, Poland."
+
+- id: siggraph-2027
+  title: "SIGGRAPH 2027"
+  full_name: "ACM SIGGRAPH 2027 — Technical Papers"
+  organizer: "ACM SIGGRAPH"
+  url: "https://s2027.siggraph.org/"
+  deadline: "2027-01-28 22:00"
+  timezone: "UTC"
+  start_date: "2027-08-08"
+  end_date: "2027-08-12"
+  categories:
+    - cv
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - graphics
+    - generative
+  note: "Submission form and conflicts due Jan 21; upload deadline Jan 29. Anaheim, California."
+
+- id: icmr-2027
+  title: "ICMR 2027"
+  full_name: "17th ACM International Conference on Multimedia Retrieval"
+  organizer: "ACM SIGMM"
+  url: "https://www.icmr2027.org/"
+  deadline: "2027-01-31 23:59"
+  timezone: "AoE"
+  start_date: "2027-06-07"
+  end_date: "2027-06-10"
+  categories:
+    - ir
+    - cv
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - multimedia
+    - retrieval
+  note: "Regular papers. Singapore."
+
+- id: eusipco-2027
+  title: "EUSIPCO 2027"
+  full_name: "35th European Signal Processing Conference"
+  organizer: "EURASIP"
+  url: "https://eusipco2027.de/"
+  deadline: "2027-02-06 23:59"
+  timezone: "AoE"
+  start_date: "2027-08-30"
+  end_date: "2027-09-03"
+  categories:
+    - speech
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - signal-processing
+    - audio
+  note: "Conference papers; journal-paper presentations due Apr 30. Darmstadt, Germany."
+
+- id: miccai-2027
+  title: "MICCAI 2027"
+  full_name: "30th International Conference on Medical Image Computing and Computer Assisted Intervention"
+  organizer: "MICCAI Society"
+  url: "https://conferences.miccai.org/2027/en/"
+  deadline: "2027-02-25 23:59"
+  timezone: "US/Pacific"
+  categories:
+    - cv
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - medical-imaging
+  estimated: true
+  note: "Projected from recent cycles (late February, with an intention-to-submit step about two weeks earlier); dates not posted yet. Auckland, New Zealand."
+
+- id: cec-2027
+  title: "IEEE CEC 2027"
+  full_name: "IEEE Congress on Evolutionary Computation 2027"
+  organizer: "IEEE CIS"
+  url: "https://ieeecec.org/2027"
+  deadline: "2027-02-28 23:59"
+  timezone: "AoE"
+  start_date: "2027-07-25"
+  end_date: "2027-07-28"
+  categories:
+    - ai
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - evolutionary-computation
+  note: "Full papers; the site says no extension will be given. Edinburgh, Scotland."
+
+- id: cog-2027
+  title: "IEEE CoG 2027"
+  full_name: "IEEE Conference on Games 2027"
+  organizer: "IEEE CIS"
+  url: "https://cog2027.u-aizu.ac.jp/"
+  deadline: "2027-03-01 23:59"
+  timezone: "AoE"
+  start_date: "2027-08-02"
+  end_date: "2027-08-05"
+  categories:
+    - ai
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - games
+    - game-playing-agents
+  note: "Full technical papers; auxiliary papers due May 15. Aizuwakamatsu, Japan."
+
+- id: icdar-2027
+  title: "ICDAR 2027"
+  full_name: "International Conference on Document Analysis and Recognition 2027"
+  organizer: "IAPR"
+  url: "https://icdar2027.org/"
+  deadline: "2027-03-05 23:59"
+  timezone: "AoE"
+  start_date: "2027-08-18"
+  end_date: "2027-08-22"
+  categories:
+    - cv
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - document-AI
+    - OCR
+  note: "Conference track; abstracts due Feb 26. Kuala Lumpur, Malaysia."
+
+- id: icip-2027
+  title: "ICIP 2027"
+  full_name: "IEEE International Conference on Image Processing 2027"
+  organizer: "IEEE SPS"
+  url: "https://2027.ieeeicip.org/"
+  deadline: "2027-03-31 23:59"
+  timezone: "AoE"
+  start_date: "2027-11-29"
+  end_date: "2027-12-03"
+  categories:
+    - cv
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - image-processing
+  note: "Co-located with IEEE CAI 2027. Singapore."
+
+- id: acmmm-2027
+  title: "ACM MM 2027"
+  full_name: "35th ACM International Conference on Multimedia"
+  organizer: "ACM SIGMM"
+  url: "https://2027.acmmm.org/"
+  deadline: "2027-04-08 23:59"
+  timezone: "AoE"
+  start_date: "2027-11-08"
+  end_date: "2027-11-12"
+  categories:
+    - cv
+  format: "in-person"
+  platform: "openreview"
+  tags:
+    - multimedia
+    - multimodal
+  estimated: true
+  note: "Projected from recent cycles (early April, abstract about a week earlier); call not published yet. Hong Kong."
+
+- id: ijcb-2027
+  title: "IJCB 2027"
+  full_name: "IEEE International Joint Conference on Biometrics 2027"
+  organizer: "IEEE Biometrics Council & IAPR"
+  url: "https://ijcb2027.ieee-biometrics.org/"
+  deadline: "2027-04-10 23:59"
+  timezone: "AoE"
+  start_date: "2027-09-13"
+  end_date: "2027-09-17"
+  categories:
+    - cv
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - biometrics
+  note: "Foz do Iguaçu, Brazil."
+
+- id: kr-2027
+  title: "KR 2027"
+  full_name: "24th International Conference on Principles of Knowledge Representation and Reasoning"
+  organizer: "KR Inc."
+  url: "https://kr.org/KR2027/"
+  deadline: "2027-04-28 23:59"
+  timezone: "AoE"
+  start_date: "2027-09-21"
+  end_date: "2027-09-24"
+  categories:
+    - ai
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - knowledge-representation
+    - reasoning
+  note: "Main track; abstracts due Apr 23, author response Jun 15-18. Buenos Aires, Argentina."
+
+- id: emnlp-2027
+  title: "EMNLP 2027"
+  full_name: "2027 Conference on Empirical Methods in Natural Language Processing"
+  organizer: "ACL"
+  url: "https://aclrollingreview.org/dates"
+  deadline: "2027-05-24 23:59"
+  timezone: "AoE"
+  categories:
+    - nlp
+  format: "in-person"
+  platform: "openreview"
+  tags:
+    - NLP
+    - LLM
+  estimated: true
+  note: "Projected: EMNLP normally takes submissions through the May ACL Rolling Review cycle. Confirm once the call is out."
+
+- id: icdm-2027
+  title: "ICDM 2027"
+  full_name: "IEEE International Conference on Data Mining 2027"
+  organizer: "IEEE"
+  url: "https://icdm2027-website.onrender.com/"
+  deadline: "2027-06-06 23:59"
+  timezone: "AoE"
+  start_date: "2027-11-15"
+  end_date: "2027-11-18"
+  categories:
+    - data-mining
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - data-mining
+  estimated: true
+  note: "Full-paper date is marked tentative by the organizers. Brisbane, Australia."

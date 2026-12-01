@@ -1,12 +1,15 @@
 import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/next";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 import "./globals.css";
 
 const siteUrl = "https://agentdeadlines.com";
 
 export const metadata: Metadata = {
   title: "AgentDeadlines — AI Agent Hackathon & Competition Deadline Tracker",
+  // Per-page canonicals are set in each page's own metadata.
   description:
     "Never miss an AI Agent hackathon or competition deadline. Track upcoming AI agent competitions, hackathons, and benchmark challenges in one place.",
   metadataBase: new URL(siteUrl),
@@ -54,8 +57,20 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className="min-h-screen antialiased">
-        {children}
+      <body className="min-h-screen antialiased flex flex-col">
+        <Header />
+        {/* Same intro on every tab; only the list below changes. */}
+        <section className="w-full max-w-5xl mx-auto px-4 pt-8">
+          <p className="text-2xl md:text-3xl font-bold tracking-tight text-white">
+            Never miss a deadline.
+          </p>
+          <p className="text-white/50 text-sm mt-2 max-w-2xl leading-relaxed">
+            AI agent hackathons, AI competitions, conference papers and sports tech calls in one
+            place, sorted by what closes next.
+          </p>
+        </section>
+        <div className="flex-1">{children}</div>
+        <Footer />
         <Analytics />
         <SpeedInsights />
       </body>

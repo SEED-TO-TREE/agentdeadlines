@@ -333,3 +333,253 @@
     - LLM
     - attribution
   note: "Identify which of 18 frontier LLMs wrote each passage. Entry deadline Jan 6."
+
+- id: deck-the-pixels-2026
+  title: "Deck the Pixels"
+  full_name: "Deck the Pixels: A Holiday Design Challenge with Nano Banana in Adobe Photoshop"
+  organizer: "Google"
+  url: "https://deckthepixels.devpost.com/"
+  deadline: "2026-12-07 16:00"
+  timezone: "US/Eastern"
+  start_date: "2026-11-10"
+  end_date: "2026-12-07"
+  prize: "$25,000"
+  categories:
+    - competition
+  format: "online"
+  platform: "devpost"
+  tags:
+    - generative-AI
+    - design
+    - no-code
+  note: "Holiday design challenge using the Nano Banana model inside Photoshop; no coding required."
+
+- id: hack-brasil-2026
+  title: "Hack Brasil 2026"
+  full_name: "Hack Brasil 2026 — Hackathon Nacional"
+  organizer: "Hack Brasil"
+  url: "https://hackbrasil.com/"
+  deadline: "2026-12-12 23:59"
+  timezone: "America/Sao_Paulo"
+  start_date: "2026-11-04"
+  end_date: "2026-12-12"
+  prize: "R$2M+ in prizes and benefits"
+  categories:
+    - hackathon
+  format: "hybrid"
+  platform: "independent"
+  tags:
+    - brazil
+    - fintech
+    - health
+  note: "Month-long online build phase across seven tracks (AI agents among them), then an in-person final in São Paulo."
+
+- id: qnx-global-hackathon-2026
+  title: "QNX Global Hackathon"
+  full_name: "QNX Global Hackathon: The Power to Shape the World"
+  organizer: "QNX"
+  url: "https://qnx.devpost.com/"
+  deadline: "2026-12-15 14:00"
+  timezone: "US/Eastern"
+  start_date: "2026-11-02"
+  end_date: "2026-12-15"
+  prize: "$50,000"
+  categories:
+    - hackathon
+  format: "online"
+  platform: "devpost"
+  tags:
+    - embedded
+    - real-time
+    - IoT
+  note: "Anything that runs on QNX 8.0 or helps others build for it; free access via QNX Everywhere."
+
+- id: bfl-flux-in-production-2026
+  title: "FLUX: In Production"
+  full_name: "FLUX: In Production — Black Forest Labs x Encode Club"
+  organizer: "Black Forest Labs & Encode Club"
+  url: "https://www.encodeclub.com/programmes/bfl-flux-in-production"
+  deadline: "2026-12-16 23:59"
+  timezone: "UTC"
+  start_date: "2026-11-30"
+  end_date: "2026-12-16"
+  prize: "$25,000+"
+  categories:
+    - competition
+  format: "online"
+  platform: "encode"
+  tags:
+    - generative-AI
+    - video
+    - image
+  note: "Two-week challenge answering real briefs from RTL, Nura Studios and Studio Babelsberg with FLUX image and video models."
+
+- id: cloud9-jetbrains-2027
+  title: "Cloud9 x JetBrains: Sky's The Limit"
+  full_name: "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026"
+  organizer: "Cloud9 & JetBrains"
+  url: "https://cloud9.devpost.com/"
+  deadline: "2027-01-12 11:00"
+  timezone: "US/Pacific"
+  start_date: "2026-11-17"
+  end_date: "2027-01-12"
+  prize: "$25,000"
+  categories:
+    - hackathon
+  format: "online"
+  platform: "devpost"
+  tags:
+    - esports
+    - coding-agent
+    - analytics
+  note: "Scouting and draft tools on official VALORANT and League of Legends data from GRID, built with JetBrains' Junie coding agent."
+
+- id: ultimate-ai-game-hackathon-2027
+  title: "Ultimate AI Game Hackathon"
+  full_name: "Ultimate AI Game Hackathon"
+  organizer: "lablab.ai (Starfield Labs)"
+  url: "https://lablab.ai/ai-hackathons/ultimate-ai-game-hackathon"
+  deadline: "2027-01-31 23:59"
+  timezone: "Europe/Berlin"
+  start_date: "2026-11-27"
+  end_date: "2027-01-31"
+  categories:
+    - hackathon
+  format: "online"
+  platform: "lablab"
+  tags:
+    - games
+    - generative-AI
+  note: "Two-month online build: make your own game with AI, inspired by GTA VI."
+
+- id: pico-space-program-2027
+  title: "Build with AI — PICO Space Program"
+  full_name: "Build with AI — PICO Space Program"
+  organizer: "XR Bootcamp & PICO"
+  url: "https://pico-space-program.devpost.com/"
+  deadline: "2027-02-01 12:00"
+  timezone: "US/Pacific"
+  start_date: "2026-11-18"
+  end_date: "2027-02-01"
+  prize: "$50,000"
+  categories:
+    - hackathon
+  format: "online"
+  platform: "devpost"
+  tags:
+    - XR
+    - spatial
+    - coding-agent
+  note: "Ship a spatial app with your AI coding agent and the PICO CLI; Android and Unity tracks, no headset needed."
+
+- id: developerweek-2027-hackathon
+  title: "DeveloperWeek 2027 Hackathon"
+  full_name: "DeveloperWeek 2027 Hackathon"
+  organizer: "DevNetwork"
+  url: "https://developerweek-2027-hackathon.devpost.com/"
+  deadline: "2027-02-11 23:59"
+  timezone: "US/Pacific"
+  start_date: "2027-01-25"
+  end_date: "2027-02-11"
+  prize: "$6,000+ cash"
+  categories:
+    - hackathon
+  format: "hybrid"
+  platform: "devpost"
+  tags:
+    - developer-tools
+    - API
+    - sponsor-challenges
+  note: "Online build from Jan 25, in-person finale at Santa Clara Convention Center Feb 10-11. Sponsor challenges announced in January."
+
+- id: treehacks-2027
+  title: "TreeHacks 2027"
+  full_name: "TreeHacks 2027 — Stanford's Flagship Hackathon"
+  organizer: "TreeHacks (Stanford University)"
+  url: "https://treehacks.com/"
+  deadline: "2027-02-14 23:59"
+  timezone: "US/Pacific"
+  start_date: "2027-02-12"
+  end_date: "2027-02-14"
+  prize: "$1M+ (per organizers)"
+  categories:
+    - hackathon
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - students
+    - hardware
+  note: "36 hours, eight tracks. Application required and closes earlier — check the site; travel covered for accepted hackers."
+
+- id: hacklytics-2027
+  title: "Hacklytics 2027"
+  full_name: "Hacklytics 2027 — Georgia Tech Data Science Hackathon"
+  organizer: "Data Science @ GT"
+  url: "https://hacklytics.io/"
+  deadline: "2027-02-28 23:59"
+  timezone: "US/Eastern"
+  start_date: "2027-02-26"
+  end_date: "2027-02-28"
+  categories:
+    - hackathon
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - students
+    - data-science
+    - sports-analytics
+  note: "Free 36-hour data science and AI hackathon for 1,000+ hackers in Atlanta; tracks include finance and sports analytics."
+
+- id: hack-nation-global-ai-8-2027
+  title: "Hack-Nation Global AI Hackathon 8"
+  full_name: "Hack-Nation Global AI Hackathon 8 — February 2027"
+  organizer: "Hack-Nation"
+  url: "https://hack-nation.ai/start"
+  deadline: "2027-02-28 23:59"
+  timezone: "UTC"
+  start_date: "2027-02-27"
+  end_date: "2027-02-28"
+  categories:
+    - hackathon
+  format: "hybrid"
+  platform: "independent"
+  tags:
+    - global
+    - startups
+  note: "Hybrid weekend hackathon; applications are open and need host approval."
+
+- id: ai-hackathon-greece-2027
+  title: "AI Hackathon Greece 2027"
+  full_name: "AI Hackathon Greece 2027 (3rd Edition)"
+  organizer: "ACE, Athens University of Economics and Business"
+  url: "https://www.hackathongreece.ai/"
+  deadline: "2027-03-21 23:59"
+  timezone: "Europe/Athens"
+  start_date: "2027-03-19"
+  end_date: "2027-03-21"
+  categories:
+    - hackathon
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - europe
+    - startups
+  note: "72 hours in Athens on challenges set by ACE and partners; applications open in December 2026."
+
+- id: hsil-hackathon-2027
+  title: "HSIL Hackathon 2027"
+  full_name: "HSIL Hackathon 2027: Building High-Value Health Systems, Leveraging AI"
+  organizer: "Harvard Health Systems Innovation Lab"
+  url: "https://hsph.harvard.edu/research/health-systems-innovation-lab/work/hsil-hackathon-2027-building-high-value-health-systems-leveraging-ai/"
+  deadline: "2027-04-17 23:59"
+  timezone: "US/Eastern"
+  start_date: "2027-04-16"
+  end_date: "2027-04-17"
+  categories:
+    - hackathon
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - health
+    - students
+  note: "Two-day health-systems AI hackathon at a Boston hub and partner hubs worldwide; winners join a venture program."

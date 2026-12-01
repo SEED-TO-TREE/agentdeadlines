@@ -7,6 +7,8 @@ export interface SectionConfig {
   /** Tab label in the header */
   label: string;
   href: string;
+  /** Page-level <h1>; kept for crawlers and screen readers, not shown in the shared layout. */
+  heading: string;
   /** YAML file under data/ */
   file: string;
   categories: CategoryOption[];
@@ -17,6 +19,7 @@ export const SECTIONS: SectionConfig[] = [
     id: "agents",
     label: "AI Agents",
     href: "/",
+    heading: "AI Agent Hackathon & Competition Deadlines",
     file: "events.yaml",
     categories: [
       { value: "hackathon", label: "Hackathon" },
@@ -28,6 +31,7 @@ export const SECTIONS: SectionConfig[] = [
     id: "ai",
     label: "AI Competitions",
     href: "/ai-competitions",
+    heading: "AI Competition & Hackathon Deadlines",
     file: "ai.yaml",
     categories: [
       { value: "hackathon", label: "Hackathon" },
@@ -39,6 +43,7 @@ export const SECTIONS: SectionConfig[] = [
     id: "conferences",
     label: "AI Conferences",
     href: "/conferences",
+    heading: "AI Conference Deadlines",
     file: "conferences.yaml",
     categories: [
       { value: "ml", label: "ML" },
@@ -55,6 +60,7 @@ export const SECTIONS: SectionConfig[] = [
     id: "sports",
     label: "Sports Tech",
     href: "/sports-tech",
+    heading: "Sports Tech Deadlines",
     file: "sports.yaml",
     categories: [
       { value: "competition", label: "Competition" },
