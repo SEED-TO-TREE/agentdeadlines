@@ -9,12 +9,5 @@ export const metadata: Metadata = {
 };
 
 export default function Conferences() {
-  return (
-    <SectionPage
-      section="conferences"
-      heading="AI Conference Deadlines"
-      intro="{count} upcoming paper deadlines at AI, ML, vision, NLP, robotics and data-mining conferences. The countdown is to the full-paper deadline; abstract deadlines are in each note."
-      showEstimatedHint
-    />
-  );
+  return <SectionPage section="conferences" />;
 }

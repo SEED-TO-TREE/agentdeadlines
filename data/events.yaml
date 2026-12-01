@@ -1287,11 +1287,11 @@
   title: "Lablab.ai AI Agent Hackathons"
   full_name: "Lablab.ai — Recurring AI Agent Hackathons"
   organizer: "Lablab.ai"
-  url: "https://lablab.ai/event"
-  deadline: "2026-12-31 23:59"
+  url: "https://lablab.ai/ai-hackathons"
+  deadline: "2027-12-31 23:59"
   timezone: "UTC"
   start_date: "2025-01-01"
-  end_date: "2026-12-31"
+  end_date: "2027-12-31"
   prize: "Varies per event"
   categories:
     - hackathon
@@ -1301,7 +1301,7 @@
     - agent
     - LLM
     - recurring
-  note: "New AI hackathons every 2-3 weeks, check site for latest"
+  note: "Rolling listing, now branded Starfield Labs: new AI hackathons every few weeks, check the site for the latest."
 
 - id: ai-expo-hackathon-2026
   title: "AI+ Expo Hackathon 2026"
@@ -3059,9 +3059,9 @@
   full_name: "Codegeist 2026: Atlassian's Forge Hackathon"
   organizer: "Atlassian"
   url: "https://codegeist2026.devpost.com/"
-  deadline: "2026-12-23 23:59"
+  deadline: "2026-12-22 12:00"
   timezone: "US/Pacific"
-  end_date: "2026-12-23"
+  end_date: "2026-12-22"
   prize: "$120,000"
   categories:
     - hackathon
@@ -3072,3 +3072,280 @@
     - rovo
     - MCP
   note: "Build Rovo agents and MCP-powered apps on Atlassian Forge."
+
+- id: ethglobal-agentic-markets-2026
+  title: "ETHGlobal Agentic Markets"
+  full_name: "ETHGlobal Agentic Markets — AI Agents and Onchain Markets"
+  organizer: "ETHGlobal"
+  url: "https://ethglobal.com/events/agenticmarkets"
+  deadline: "2026-12-10 23:59"
+  timezone: "UTC"
+  start_date: "2026-12-03"
+  end_date: "2026-12-10"
+  prize: "$25,000"
+  categories:
+    - hackathon
+  format: "online"
+  platform: "ethglobal"
+  tags:
+    - agent
+    - web3
+    - DeFi
+  note: "Week-long async hackathon on AI agents and onchain markets; apply by Dec 2. Sponsor prizes from Hedera, Uniswap Foundation and ENS."
+
+- id: hack-infra-futuro-2026
+  title: "Hack Infra Futuro 2026"
+  full_name: "Hack Infra Futuro 2026 — Infrastructure for AI Agents"
+  organizer: "Velum Labs & Universidad del Desarrollo"
+  url: "https://hackinfrafuturo.cl/"
+  deadline: "2026-12-06 23:59"
+  timezone: "America/Santiago"
+  start_date: "2026-12-05"
+  end_date: "2026-12-06"
+  prize: "$12,000"
+  categories:
+    - hackathon
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - agent
+    - infrastructure
+    - developer-tools
+  note: "24-hour application-only hackathon in Santiago, Chile on infra and dev tools that let agents work with real systems."
+
+- id: neo4j-relate-2026
+  title: "Relate by Neo4j Hackathon"
+  full_name: "Relate by Neo4j Hackathon — An Open Source, Embedded Database for AI Agents"
+  organizer: "Neo4j"
+  url: "https://relate.devpost.com/"
+  deadline: "2026-12-11 18:00"
+  timezone: "US/Pacific"
+  start_date: "2026-11-11"
+  end_date: "2026-12-11"
+  prize: "Mac Studio + 2 Mac minis"
+  categories:
+    - hackathon
+  format: "online"
+  platform: "devpost"
+  tags:
+    - agent
+    - memory
+    - graph
+  note: "Build with Relate, Neo4j's embedded open-source database for agents. Repo must carry the 'relate' GitHub topic."
+
+- id: apart-agent-attribution-2026
+  title: "Agent Attribution Hackathon"
+  full_name: "Apart Research Agent Attribution Hackathon"
+  organizer: "Apart Research"
+  url: "https://apartresearch.com/sprints/agent-attribution-2026"
+  deadline: "2026-12-13 23:59"
+  timezone: "AoE"
+  start_date: "2026-12-11"
+  end_date: "2026-12-13"
+  prize: "$8,000"
+  categories:
+    - hackathon
+  format: "hybrid"
+  platform: "apart"
+  tags:
+    - agent
+    - safety
+    - attribution
+  note: "Weekend research sprint on telling who is behind an AI agent's actions. Submit a PDF report; $500 Adaption credits for every participant."
+
+- id: band-dark-factory-dec-2026
+  title: "Dark Factory Hackathon (December)"
+  full_name: "Dark Factory Hackathon — Local Models, Real Code, One BAND of Agents"
+  organizer: "BAND & lablab.ai"
+  url: "https://lablab.ai/ai-hackathons/dark-factory-hackathon"
+  deadline: "2026-12-21 18:00"
+  timezone: "Europe/Berlin"
+  start_date: "2026-12-14"
+  end_date: "2026-12-21"
+  categories:
+    - hackathon
+  format: "online"
+  platform: "lablab"
+  tags:
+    - agent
+    - multi-agent
+    - local-models
+  note: "At least three agents must plan, hand off and check each other's work through BAND, with coding agents on an open model run locally. Teams of 1-6."
+
+- id: tsmc-careerhack-2027
+  title: "TSMC IT CareerHack 2027"
+  full_name: "TSMC IT CareerHack 2027 — AI Co-worker Agents"
+  organizer: "TSMC"
+  url: "https://www.tsmc.com/static/english/careers/Careerhack/index.html"
+  deadline: "2026-12-27 23:59"
+  timezone: "Asia/Taipei"
+  start_date: "2027-02-12"
+  end_date: "2027-02-13"
+  categories:
+    - hackathon
+  format: "hybrid"
+  platform: "independent"
+  tags:
+    - agent
+    - students
+    - LLM
+  note: "Countdown is to the application deadline. University teams of four; online coding rounds pick finalists who build AI co-worker agents at the Hack Day in Taipei, Feb 12-13."
+
+- id: frontieror-challenge-2027
+  title: "FrontierOR Challenge"
+  full_name: "FrontierOR Challenge — Agentic Operations Research"
+  organizer: "FrontierOR, MIT & Alpha Z"
+  url: "https://frontieror-challenge.com/"
+  deadline: "2026-12-27 23:59"
+  timezone: "US/Eastern"
+  start_date: "2027-01-04"
+  end_date: "2027-02-14"
+  prize: "$21,000"
+  categories:
+    - competition
+    - benchmark
+  format: "online"
+  platform: "independent"
+  tags:
+    - agent
+    - optimization
+    - operations-research
+  note: "Countdown is to registration and team lock. Build agentic workflows that design and improve optimization algorithms: Stage 1 Jan 4-31 (60 problems), final Feb 8-14."
+
+- id: kaggle-ple-agent-harness-2027
+  title: "Agent Harness on Physical-Engineering's Last Exam"
+  full_name: "Google — Agent Harness on Physical-Engineering's Last Exam"
+  organizer: "Google & Kaggle"
+  url: "https://www.kaggle.com/competitions/physical-engineerings-last-exam"
+  deadline: "2027-01-05 23:59"
+  timezone: "UTC"
+  start_date: "2026-11-17"
+  prize: "$400,000"
+  categories:
+    - competition
+    - benchmark
+  format: "online"
+  platform: "kaggle"
+  tags:
+    - agent
+    - harness
+    - engineering
+  note: "Countdown is to the entry deadline; confirm the final submission date on Kaggle. Open-source agent harness plus a Google-sponsored model on 85 long-horizon engineering tasks."
+
+- id: aws-agentic-ai-hackathon-3-2027
+  title: "Agentic AI Hackathon 3.0"
+  full_name: "Agentic AI Hackathon 3.0: Build the Next Generation of AI Agents"
+  organizer: "Devnovate & AWS Builder Loft"
+  url: "https://builder.aws.com/content/3JmucEOSZ51PQGX413wRKwij7UK/agentic-ai-hackathon-30-build-the-next-generation-of-ai-agents"
+  deadline: "2027-01-08 23:59"
+  timezone: "US/Pacific"
+  start_date: "2027-01-08"
+  end_date: "2027-01-08"
+  categories:
+    - hackathon
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - agent
+    - AWS
+  note: "One-day build and demo of agentic AI prototypes at the AWS Builder Loft in San Francisco."
+
+- id: cognizant-open-agentic-web-2027
+  title: "Open Agentic Web Challenge"
+  full_name: "Open Agentic Web Challenge — Build the Infrastructure and First Pages of the Open Agentic Web"
+  organizer: "Cognizant"
+  url: "https://cognizant-agenticweb.devpost.com/"
+  deadline: "2027-01-11 16:00"
+  timezone: "UTC"
+  start_date: "2026-11-11"
+  end_date: "2027-01-11"
+  prize: "$10,000"
+  categories:
+    - hackathon
+  format: "online"
+  platform: "devpost"
+  tags:
+    - agent
+    - web
+    - browser-agent
+  note: "Agents that run in the browser and the open infrastructure around them. Cash plus Mozilla credits; judges from Cognizant and MIT's Project NANDA."
+
+- id: pictet-agentic-ai-hackathon-2027
+  title: "Pictet Hackathon 2027: Agentic AI"
+  full_name: "Pictet Hackathon 2027: Agentic AI in Geneva"
+  organizer: "Tenity & Pictet"
+  url: "https://www.tenity.com/program/pictet-hackathon/"
+  deadline: "2027-01-07 23:59"
+  timezone: "Europe/Zurich"
+  start_date: "2027-03-11"
+  end_date: "2027-03-12"
+  categories:
+    - hackathon
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - agent
+    - fintech
+  note: "Countdown is to the application deadline. Two days at Pictet's Lab 66 on agentic AI for financial services; official side event of AMLD at EPFL."
+
+- id: postman-anthropic-agents-apis-2027
+  title: "Agents & APIs Hackathon"
+  full_name: "AI Agents & APIs Hackathon — Postman x Anthropic"
+  organizer: "Postman & Anthropic"
+  url: "https://luma.com/anthropic-postman-SF-hackathon"
+  deadline: "2027-01-29 23:59"
+  timezone: "US/Pacific"
+  start_date: "2027-01-29"
+  end_date: "2027-01-29"
+  prize: "$23,000"
+  categories:
+    - hackathon
+  format: "in-person"
+  platform: "luma"
+  tags:
+    - agent
+    - API
+    - claude
+  note: "One day in San Francisco building production-ready agents with Postman Agent Mode and Claude Code. $18K cash plus Claude credits; registration needs host approval."
+
+- id: wsdm-cup-2027-agentic-search
+  title: "WSDM Cup 2027: Agentic Search"
+  full_name: "WSDM Cup 2027 — Agentic Search over Instruction Trajectories"
+  organizer: "ACM WSDM 2027"
+  url: "https://wsdm2027-cup.github.io/agenticsearch/"
+  deadline: "2027-02-05 23:59"
+  timezone: "UTC"
+  start_date: "2026-12-04"
+  end_date: "2027-02-05"
+  prize: "$10,000"
+  categories:
+    - competition
+    - benchmark
+  format: "online"
+  platform: "independent"
+  tags:
+    - agent
+    - retrieval
+    - trajectories
+  note: "Agent, tools and limits are fixed; your method picks what the agent reads from past solution trajectories. New-team registration closes Dec 27; 5 submissions total."
+
+- id: generalist-gaming-agents-2027
+  title: "Generalist Gaming Agents"
+  full_name: "Generalist Gaming Agents — Kaggle Competition"
+  organizer: "GARC (Generalist Agent Research Collective)"
+  url: "https://www.kaggle.com/competitions/generalist-gaming-agent"
+  deadline: "2027-03-01 23:59"
+  timezone: "UTC"
+  start_date: "2026-11-23"
+  end_date: "2027-03-01"
+  prize: "$50,000"
+  categories:
+    - competition
+    - benchmark
+  format: "online"
+  platform: "kaggle"
+  tags:
+    - agent
+    - games
+    - continual-learning
+  note: "One offline agent plays 32 real-time browser games across 10+ genres; 28 stay hidden. Entry and team-merger deadline Feb 22."

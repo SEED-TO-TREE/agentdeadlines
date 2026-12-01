@@ -9,11 +9,5 @@ export const metadata: Metadata = {
 };
 
 export default function AICompetitions() {
-  return (
-    <SectionPage
-      section="ai"
-      heading="AI Competition & Hackathon Deadlines"
-      intro="{count} upcoming AI and ML hackathons, Kaggle competitions and data challenges. Agent-specific events live on the AI Agents tab."
-    />
-  );
+  return <SectionPage section="ai" />;
 }

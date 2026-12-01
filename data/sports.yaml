@@ -235,8 +235,7 @@
   tags:
     - biomedical
     - wearable
-  estimated: true
-  note: "4-page full papers (IEEE Xplore); poster-paper track due ~Feb 21. Singapore. Date from unofficial listings until the official CFP is up."
+  note: "Full contributed papers (IEEE Xplore); 1-page research poster papers due Apr 23. Workshop and mini-symposium proposals also Jan 24. Singapore."
 
 - id: imwut-feb-2027
   title: "IMWUT (Feb 2027 cycle)"
@@ -417,3 +416,20 @@
     - sports-analytics
     - tracking-data
   note: "Written analysis of NFL Combine player-tracking data; separate undergraduate track."
+
+- id: mit-ssac-2027-startup
+  title: "MIT Sloan SSAC 2027 Startup Competition"
+  full_name: "MIT Sloan Sports Analytics Conference 2027 Startup Competition & Trade Show"
+  organizer: "MIT Sloan"
+  url: "https://www.sloansportsconference.com/startup-competition-trade-show"
+  deadline: "2026-12-31 23:59"
+  timezone: "US/Eastern"
+  prize: "Finals pitch at SSAC"
+  categories:
+    - competition
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - startup
+    - sports-analytics
+  note: "For sports startups that have raised under $15M, have not won before and are still founder-owned. Finalists pitch on stage in Boston."
