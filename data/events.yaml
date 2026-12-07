@@ -3349,3 +3349,23 @@
     - games
     - continual-learning
   note: "One offline agent plays 32 real-time browser games across 10+ genres; 28 stay hidden. Entry and team-merger deadline Feb 22."
+
+- id: speed-demon-ii-2027
+  title: "Speed Demon II: Golden Gate Grand Prix"
+  full_name: "Speed Demon Part II: Golden Gate Grand Prix, an online optimisation hackathon for coding agents"
+  organizer: "Hackathon Raptors"
+  url: "https://speeddemon.dev/2027/?utm_source=agentdeadlines"
+  deadline: "2027-01-30 15:00"
+  timezone: "UTC"
+  start_date: "2027-01-29"
+  end_date: "2027-02-01"
+  prize: "$2,000 cash + $9,000+ partner prizes"
+  categories:
+    - hackathon
+  format: "online"
+  platform: "independent"
+  tags:
+    - agent
+    - coding-agents
+    - performance
+  note: "Teams of 1-4 and their coding agents make slow code fast in 26 languages with no JIT; every benchmarked push sets the speed of the team's car in a live 3D race of San Francisco. Free."
