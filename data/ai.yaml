@@ -583,3 +583,79 @@
     - health
     - students
   note: "Two-day health-systems AI hackathon at a Boston hub and partner hubs worldwide; winners join a venture program."
+
+- id: presage-smartspectra-round2-2026
+  title: "Presage SmartSpectra SDK Challenge (Round 2)"
+  full_name: "Presage SmartSpectra SDK Challenge: Round Two"
+  organizer: "Presage & DEV"
+  url: "https://dev.to/devteam/join-the-presage-smartspectra-sdk-challenge-round-two-3000-in-prizes-across-10-winners-196j"
+  deadline: "2026-12-27 23:59"
+  timezone: "US/Pacific"
+  start_date: "2026-12-09"
+  end_date: "2026-12-27"
+  prize: "$3,000 ($300 × 10 winners)"
+  categories:
+    - competition
+  format: "online"
+  platform: "dev"
+  tags:
+    - health
+    - computer-vision
+    - sdk
+  note: "Build an app on a live camera-derived signal (pulse, breathing, HRV or expressions) and explain camera consent and data handling. Enter with a DEV post tagged #presagechallenge, a public repo and a demo video. Confirm the cut-off time on DEV."
+
+- id: amd-physical-ai-safety-2027
+  title: "AMD Physical AI Behavioral Safety Challenge"
+  full_name: "AMD Global Physical AI Behavioral Safety Challenge"
+  organizer: "AMD & Zindi"
+  url: "https://zindi.world/competitions/amd-global-physical-ai-safety-challenge"
+  deadline: "2027-01-31 23:59"
+  timezone: "UTC"
+  end_date: "2027-03-30"
+  prize: "$10,000"
+  categories:
+    - competition
+  format: "online"
+  platform: "zindi"
+  tags:
+    - physical-ai
+    - robotics
+    - safety
+  note: "Countdown is to the Phase 1 submission deadline; the competition ends Mar 30. Join the AMD AI Developer Program, earn the ROCm Certified Associate certificate before Phase 1 closes, and use AMD hardware or ROCm in the solution. Cloud GPU credits provided."
+
+- id: ask-2027
+  title: "ASK 2027 (AI Co-Scientist Challenge Korea)"
+  full_name: "AI Co-Scientist Challenge Korea 2027"
+  organizer: "MSIT / KIST / NAIS"
+  url: "https://www.aitimes.com/news/articleView.html?idxno=218306"
+  deadline: "2027-01-07 23:59"
+  timezone: "Asia/Seoul"
+  start_date: "2026-12-11"
+  prize: "₩32M total + follow-on R&D (₩300M/yr, up to 3 years)"
+  categories:
+    - competition
+  format: "hybrid"
+  platform: "independent"
+  tags:
+    - korea
+    - agent
+    - science
+  note: "Two tracks: solving science problems (bio, semiconductors, industrial engineering, materials, maths, drug discovery) and building AI agents for research. Finalists get time on the national supercomputer. Online briefing Dec 17. Confirm the cut-off time in the official notice."
+
+- id: daker-human-in-the-loop-2027
+  title: "DAKER Monthly Hackathon: Human in the Loop"
+  full_name: "DAKER × DACON 월간 해커톤: HUMAN IN THE LOOP"
+  organizer: "DACON"
+  url: "https://daker.ai/public/hackathons"
+  deadline: "2027-01-04 23:59"
+  timezone: "Asia/Seoul"
+  start_date: "2026-12-02"
+  prize: "₩1M total"
+  categories:
+    - hackathon
+  format: "online"
+  platform: "dacon"
+  tags:
+    - korea
+    - vibe-coding
+  note: "Plan an AI service that improves the DACON competition experience or its operations. Open to anyone, including students."

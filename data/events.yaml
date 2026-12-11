@@ -3349,3 +3349,39 @@
     - games
     - continual-learning
   note: "One offline agent plays 32 real-time browser games across 10+ genres; 28 stay hidden. Entry and team-merger deadline Feb 22."
+
+- id: twilio-voice-ai-2027
+  title: "Twilio Voice AI Hackathon"
+  full_name: "Twilio Voice AI Hackathon: Build AI agents people actually want to talk to"
+  organizer: "Twilio"
+  url: "https://twilio.devpost.com/"
+  deadline: "2027-01-25 17:00"
+  timezone: "US/Pacific"
+  start_date: "2026-12-01"
+  end_date: "2027-01-25"
+  prize: "$30,000"
+  categories:
+    - hackathon
+  format: "online"
+  platform: "devpost"
+  tags:
+    - agent
+    - voice
+  note: "Two tracks: a voice agent or hotline that does real work, or a voice-first character on a live call. Submit a public repo, a demo video under 3 minutes and a phone number judges can call. $25 Twilio credit on request."
+
+- id: aws-partner-central-agents-2027
+  title: "AWS Partnerships re:Imagined"
+  full_name: "AWS Partnerships re:Imagined – Agents and Automations Hackathon"
+  organizer: "AWS"
+  url: "https://awspartnerautomation.devpost.com/"
+  deadline: "2027-01-20 10:00"
+  timezone: "US/Pacific"
+  categories:
+    - hackathon
+  format: "online"
+  platform: "devpost"
+  tags:
+    - agent
+    - mcp
+    - aws
+  note: "Bring Partner Central agents and automations into the tools partner teams already use, via the Partner Central MCP server and APIs."
