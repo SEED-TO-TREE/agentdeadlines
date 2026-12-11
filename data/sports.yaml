@@ -433,3 +433,284 @@
     - startup
     - sports-analytics
   note: "For sports startups that have raised under $15M, have not won before and are still founder-owned. Finalists pitch on stage in Boston."
+
+- id: isbs-2027
+  title: "ISBS 2027 Rimini"
+  full_name: "45th Conference of the International Society of Biomechanics in Sports"
+  organizer: "ISBS / University of Bologna"
+  url: "https://www.isbs2027.com/submit"
+  deadline: "2027-01-15 23:59"
+  timezone: "CET"
+  start_date: "2027-06-23"
+  end_date: "2027-06-27"
+  categories:
+    - conference
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - biomechanics
+    - sports-science
+  note: "500-word anonymised abstract, max 3 references and 2 figures/tables; one abstract per presenter. Accepted abstracts appear in a Sports Biomechanics special issue. New Investigator and Sports Engineering award abstracts due Dec 21."
+
+- id: isb-2027
+  title: "ISB 2027 Sydney"
+  full_name: "XXXI Congress of the International Society of Biomechanics"
+  organizer: "ISB / ANZSB"
+  url: "https://isb2027.com/program/call-for-abstracts/"
+  deadline: "2027-01-12 23:59"
+  timezone: "Australia/Sydney"
+  start_date: "2027-07-18"
+  end_date: "2027-07-22"
+  categories:
+    - conference
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - biomechanics
+    - gait
+  note: "Biennial world congress of biomechanics; abstracts on gait, running mechanics and wearable motion capture. Confirm the deadline on the official call page."
+
+- id: chi-2027-posters
+  title: "CHI 2027 Posters"
+  full_name: "ACM CHI 2027 Posters (formerly Late-Breaking Work)"
+  organizer: "ACM SIGCHI"
+  url: "https://chi2027.acm.org/authors/posters/"
+  deadline: "2027-01-21 23:59"
+  timezone: "AoE"
+  start_date: "2027-05-10"
+  end_date: "2027-05-14"
+  categories:
+    - conference
+  format: "hybrid"
+  platform: "independent"
+  tags:
+    - hci
+    - wearable
+  note: "Up to 4 pages (ACM single column, excluding references), anonymous, via PCS. Suits user studies of real-time feedback cues. Notification Feb 18. Pittsburgh."
+
+- id: esb-2027
+  title: "ESB 2027 Berlin"
+  full_name: "32nd Congress of the European Society of Biomechanics"
+  organizer: "European Society of Biomechanics"
+  url: "https://esbiomech2027.org/abstract-submission/"
+  deadline: "2027-01-31 23:59"
+  timezone: "Europe/Berlin"
+  start_date: "2027-07-04"
+  end_date: "2027-07-07"
+  categories:
+    - conference
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - biomechanics
+    - sensors
+  note: "Abstract submission; review notifications around Mar 31."
+
+- id: asb-2027
+  title: "ASB 2027 Annual Meeting"
+  full_name: "American Society of Biomechanics 2027 Annual Meeting"
+  organizer: "American Society of Biomechanics"
+  url: "https://asbweb.org/individual-oral-and-poster-submissions/"
+  deadline: "2027-02-22 23:59"
+  timezone: "US/Eastern"
+  start_date: "2027-08-10"
+  end_date: "2027-08-13"
+  categories:
+    - conference
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - biomechanics
+    - gait
+  note: "Individual oral and poster abstracts. Symposium proposals are due in mid-January. Check the call page for the exact cut-off time."
+
+- id: infineon-boss-battle-2027
+  title: "Infineon Boss Battle in the AI Arena"
+  full_name: "Infineon Boss Battle in the AI Arena (Hackster.io)"
+  organizer: "Infineon / Hackster.io"
+  url: "https://www.hackster.io/contests/infineon-boss-battle"
+  deadline: "2027-01-03 23:59"
+  timezone: "US/Pacific"
+  categories:
+    - competition
+  format: "online"
+  platform: "hackster"
+  tags:
+    - edge-ai
+    - hardware
+  note: "Edge-AI build contest; projects must use the PSOC Edge E84 AI Kit. Winners announced Jan 29."
+
+- id: nordic-sustain-the-system-2027
+  title: "Sustain the System"
+  full_name: "Sustain the System (Nordic Semiconductor on Hackster.io)"
+  organizer: "Nordic Semiconductor / Hackster.io"
+  url: "https://www.hackster.io/contests/sustain-the-system"
+  deadline: "2027-04-25 23:59"
+  timezone: "US/Pacific"
+  categories:
+    - competition
+  format: "online"
+  platform: "hackster"
+  tags:
+    - edge-ai
+    - bluetooth
+  note: "Built around the nRF54LM20 DK; equipment-monitoring theme, with Best Edge AI Implementation and Best Use of Bluetooth awards. Winners announced May 21."
+
+- id: red-dot-design-concept-2027
+  title: "Red Dot Design Concept 2027"
+  full_name: "Red Dot Award: Design Concept 2027"
+  organizer: "Red Dot"
+  url: "https://www.red-dot.org/design-concept/dates-fees"
+  deadline: "2027-04-28 23:59"
+  timezone: "Asia/Singapore"
+  categories:
+    - competition
+  format: "online"
+  platform: "independent"
+  tags:
+    - design
+    - concept
+  note: "For concepts and prototypes not yet on the market. Entry fee SGD 350 until Jan 20, SGD 500 until Mar 17, SGD 700 until Apr 28; winner packages cost extra. Results in June."
+
+- id: gstar-audition-early-2027
+  title: "G-Star Audition (Pre/Early League)"
+  full_name: "2027 경기 창업 공모 G스타 오디션 예비·초기리그"
+  organizer: "Gyeonggi Province / GBSA"
+  url: "https://www.gsp.or.kr"
+  deadline: "2027-03-12 18:00"
+  timezone: "Asia/Seoul"
+  estimated: true
+  prize: "₩20M total (2026)"
+  categories:
+    - competition
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - korea
+    - startup
+  note: "Gyeonggi residents who are pre-founders, or Gyeonggi companies under 3 years old; any field. 2026 call ran Feb 4 – Mar 12. The growth league (₩50M total) ran Jun 8–30."
+
+- id: early-startup-package-2027
+  title: "Early Startup Package 2027"
+  full_name: "2027 초기창업패키지 창업기업 모집"
+  organizer: "Ministry of SMEs and Startups / KISED"
+  url: "https://www.k-startup.go.kr"
+  deadline: "2027-02-13 16:00"
+  timezone: "Asia/Seoul"
+  estimated: true
+  prize: "Up to ₩100M commercialisation funding"
+  categories:
+    - accelerator
+  format: "in-person"
+  platform: "k-startup"
+  tags:
+    - korea
+    - grant
+  note: "Registered companies under 3 years old. Restructured for 2027 into a general track (400 firms) and a milestone track (120). 2026 call ran Jan 23 – Feb 13; the 2027 call was not yet posted in early December."
+
+- id: bsn-2027
+  title: "IEEE BSN 2027"
+  full_name: "IEEE-EMBS International Conference on Body Sensor Networks 2027"
+  organizer: "IEEE EMBS"
+  url: "https://bsn.embs.org/"
+  deadline: "2027-06-01 23:59"
+  timezone: "AoE"
+  estimated: true
+  categories:
+    - conference
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - wearable
+    - sensors
+  note: "4-page papers plus a demo track on wearable sensing. 2026 and 2024 deadlines were both Jun 1; 2027 call not yet out."
+
+- id: medical-hack-2027
+  title: "MEDICAL HACK 2027"
+  full_name: "디지털 헬스케어 MEDICAL HACK 2027"
+  organizer: "MEDICAL HACK organising committee"
+  url: "https://www.all-con.co.kr/view/contest/537968"
+  deadline: "2027-06-29 23:59"
+  timezone: "Asia/Seoul"
+  estimated: true
+  prize: "₩13M total (2026)"
+  categories:
+    - competition
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - korea
+    - digital-health
+  note: "Digital-health hackathon open to pre-founders; wearables are a listed theme. 2026 call ran May 18 – Jun 29; the link is the 2026 notice."
+
+- id: wear-challenge-hasca-2027
+  title: "WEAR Dataset Challenge 2027"
+  full_name: "4th WEAR Dataset Challenge @ HASCA (UbiComp/ISWC 2027)"
+  organizer: "HASCA Workshop"
+  url: "https://www.kaggle.com/competitions/3rd-wear-dataset-challenge-hasca-2026"
+  deadline: "2027-07-05 23:59"
+  timezone: "AoE"
+  estimated: true
+  categories:
+    - competition
+    - workshop
+  format: "hybrid"
+  platform: "kaggle"
+  tags:
+    - imu
+    - activity-recognition
+  note: "IMU plus egocentric-video activity recognition, scored by macro-F1, with a workshop paper. 2026 paper deadline was Jul 5; the link is the 2026 Kaggle page. UbiComp/ISWC 2027 is in Seoul, Oct 3–7."
+
+- id: ispo-brandnew-2027
+  title: "ISPO BrandNew 2027"
+  full_name: "ISPO BrandNew Awards 2027"
+  organizer: "ISPO / Messe München"
+  url: "https://www.ispo.com/ispo-award-overview/brandnew"
+  deadline: "2027-08-02 23:59"
+  timezone: "Europe/Berlin"
+  estimated: true
+  prize: "Free stand or pod at the next ISPO"
+  categories:
+    - competition
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - sporting-goods
+    - startup
+  note: "Sports-goods startup award; only exhibitors in the BrandNew Village can enter. 2026 window was Jun 5 – Aug 2."
+
+- id: ioc-world-conference-2027
+  title: "IOC World Conference 2027"
+  full_name: "8th IOC World Conference – Protecting the Health of the Athlete"
+  organizer: "International Olympic Committee"
+  url: "https://www.olympics.com/ioc/medical-research/8th-ioc-world-conference-protecting-the-health-of-the-athlete/call-for-proposals"
+  deadline: "2027-08-01 23:59"
+  timezone: "CET"
+  start_date: "2027-12-01"
+  end_date: "2027-12-03"
+  categories:
+    - conference
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - injury-prevention
+    - sports-medicine
+  note: "Abstracts due Aug 1; workshop proposals due Mar 1. Prevention scope only: treatment- or rehab-only work is rejected. Monaco."
+
+- id: gyeonggi-sports-industry-2027
+  title: "Gyeonggi Sports Industry Contest 2027"
+  full_name: "2027 경기스포츠산업 공모전"
+  organizer: "Gyeonggi Province / Gyeonggi Sports Council"
+  url: "https://ggsports.spectory.net/innovation"
+  deadline: "2027-10-30 18:00"
+  timezone: "Asia/Seoul"
+  estimated: true
+  prize: "₩30M total (2026)"
+  categories:
+    - competition
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - korea
+    - wearable
+  note: "2026 call ran Sep 14 – Oct 30 with a performance-tech track listing wearables, smart training and injury prevention; open to pre-founders. Not yet announced for 2027."
