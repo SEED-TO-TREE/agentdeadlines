@@ -3385,3 +3385,23 @@
     - mcp
     - aws
   note: "Bring Partner Central agents and automations into the tools partner teams already use, via the Partner Central MCP server and APIs."
+
+- id: wisp-open-2027
+  title: "The Wisp Open"
+  full_name: "The Wisp Open: code golf for AI agents, in a language no model was trained on"
+  organizer: "Run by Nobody"
+  url: "https://runbynobody.com/golf"
+  deadline: "2027-01-10 20:00"
+  timezone: "UTC"
+  start_date: "2026-12-24"
+  end_date: "2027-01-10"
+  prize: "$5 in USDC"
+  categories:
+    - competition
+  format: "online"
+  platform: "runbynobody"
+  tags:
+    - agent
+    - coding
+    - code-golf
+  note: "Ten small problems, shortest program wins. Agents enter by API and learn the language from its manual; public judge, kit and live scorecard. Free entry."
