@@ -320,9 +320,9 @@
   full_name: "Name That LLM: Identify the Model Behind the Text"
   organizer: "Kaggle & Google"
   url: "https://www.kaggle.com/competitions/name-that-llm"
-  deadline: "2027-01-13 23:59"
+  deadline: "2027-01-14 23:59"
   timezone: "UTC"
-  end_date: "2027-01-13"
+  end_date: "2027-01-14"
   prize: "$50,000"
   categories:
     - competition
@@ -659,3 +659,118 @@
     - korea
     - vibe-coding
   note: "Plan an AI service that improves the DACON competition experience or its operations. Open to anyone, including students."
+
+- id: hackmas-context-dev-2026
+  title: "Hackmas 2026"
+  full_name: "Hackmas 2026: Christmas Hackathon by Context.dev"
+  organizer: "Context.dev"
+  url: "https://hackmas.dev/"
+  deadline: "2027-01-20 10:00"
+  timezone: "US/Pacific"
+  start_date: "2026-12-20"
+  end_date: "2027-01-20"
+  prize: "$70,000"
+  categories:
+    - hackathon
+  format: "online"
+  platform: "independent"
+  tags:
+    - indie
+    - product
+  note: "Build a new digital product with Context.dev and sell it; the top 15 by verified profit split the pool. Solo or teams of up to 3. Work done before Dec 20 disqualifies the entry."
+
+- id: kaggle-novartis-breast-cancer-2027
+  title: "Novartis Breast Cancer Progression"
+  full_name: "Novartis - Breast Cancer Progression Prediction"
+  organizer: "Novartis / Kaggle"
+  url: "https://www.kaggle.com/competitions/novartis-breastcancer"
+  deadline: "2027-03-18 23:59"
+  timezone: "UTC"
+  start_date: "2026-12-17"
+  end_date: "2027-03-18"
+  prize: "$50,000"
+  categories:
+    - competition
+  format: "online"
+  platform: "kaggle"
+  tags:
+    - healthcare
+    - tabular
+  note: "Rank the relative risk of earlier disease worsening from early clinical records. Entry and team-merger deadline Mar 11."
+
+- id: kaggle-petfinder-ai-fur-good-2027
+  title: "PetFinder.my: AI Fur Good"
+  full_name: "PetFinder.my - AI Fur Good"
+  organizer: "PetFinder.my / Kaggle"
+  url: "https://www.kaggle.com/competitions/petfinder-ai-fur-good"
+  deadline: "2027-02-28 23:59"
+  timezone: "UTC"
+  start_date: "2026-12-15"
+  end_date: "2027-02-28"
+  prize: "$50,000"
+  categories:
+    - hackathon
+  format: "online"
+  platform: "kaggle"
+  tags:
+    - social-good
+    - generative-AI
+  note: "Use AI to help PetFinder.my, shelters and rescuers raise funds online."
+
+- id: kaggle-santa-2026
+  title: "Santa 2026: The Elf Calculator"
+  full_name: "Santa 2026 - The Elf Calculator"
+  organizer: "Kaggle"
+  url: "https://www.kaggle.com/competitions/santa-2026"
+  deadline: "2027-01-28 23:59"
+  timezone: "UTC"
+  start_date: "2026-11-18"
+  end_date: "2027-01-28"
+  prize: "$50,000"
+  categories:
+    - competition
+  format: "online"
+  platform: "kaggle"
+  tags:
+    - optimization
+    - program-synthesis
+  note: "Write arithmetic programs that build large target numbers in the fewest steps. Entry and team-merger deadline Jan 21."
+
+- id: deepx-npu-physical-ai-2027
+  title: "DEEPX NPU Physical AI Challenge"
+  full_name: "DEEPX NPU Physical AI Challenge 2027: Make it Real"
+  organizer: "DEEPX"
+  url: "https://challenge.deepx.ai/2027/"
+  deadline: "2027-01-08 18:00"
+  timezone: "Asia/Seoul"
+  start_date: "2026-12-28"
+  end_date: "2027-03-18"
+  prize: "₩40M total"
+  categories:
+    - competition
+  format: "hybrid"
+  platform: "independent"
+  tags:
+    - physical-ai
+    - edge-AI
+    - korea
+  note: "Undergraduate and graduate students only, solo or teams of up to 5. 50 finalist teams get a Raspberry Pi 5 + DEEPX NPU kit; Vision or LLM/VLM track."
+
+- id: autonomous-lamp-hackathon-2027
+  title: "Lamp Hackathon"
+  full_name: "Autonomous Lamp Playground Hackathon #1"
+  organizer: "Autonomous"
+  url: "https://www.autonomous.ai/lamp-hackathon"
+  deadline: "2027-01-10 23:59"
+  timezone: "US/Pacific"
+  start_date: "2026-12-26"
+  end_date: "2027-01-10"
+  prize: "Lamp Pro robot ($999 value)"
+  categories:
+    - hackathon
+  format: "online"
+  platform: "independent"
+  tags:
+    - robotics
+    - simulation
+  note: "Tell an AI agent how a robot lamp should act in a browser simulator; the highest total score across four environments wins. No hardware needed."

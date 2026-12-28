@@ -304,7 +304,7 @@
     - korea
     - startup
   estimated: true
-  note: "Two tracks: pre-early startup centres (pre-founders and companies under 3 years, avg ₩45M, 9-month incubation) and the accelerating programme (incorporated, under 7 years, avg ₩55M). 2026 call ran Mar 9–25."
+  note: "Two tracks: pre-early startup centres (pre-founders and companies under 3 years, avg ₩45M, 9-month incubation) and the accelerating programme (incorporated, under 7 years, avg ₩55M). 2026 call ran Mar 9–25; the 2027 government notice lists both calls for February."
 
 - id: iswc-notes-briefs-2027
   title: "ISWC 2027 Notes & Briefs"
@@ -606,7 +606,7 @@
   tags:
     - korea
     - grant
-  note: "Registered companies under 3 years old. Restructured for 2027 into a general track (400 firms) and a milestone track (120). 2026 call ran Jan 23 – Feb 13; the 2027 call was not yet posted in early December."
+  note: "Registered companies under 3 years old. Restructured for 2027 into a general track (400 firms) and a milestone track (120). 2026 call ran Jan 23 – Feb 13; the 2027 government notice lists the call for January."
 
 - id: bsn-2027
   title: "IEEE BSN 2027"
@@ -714,3 +714,74 @@
     - korea
     - wearable
   note: "2026 call ran Sep 14 – Oct 30 with a performance-tech track listing wearables, smart training and injury prevention; open to pre-founders. Not yet announced for 2027."
+
+- id: innovation-world-cup-18-2027
+  title: "18th Innovation World Cup"
+  full_name: "18th Innovation World Cup (IoT, Wearables & DeepTech)"
+  organizer: "Innovation World Cup Series"
+  url: "https://www.innovationworldcup.com/innovation-world-cup/"
+  deadline: "2027-02-04 23:59"
+  timezone: "CET"
+  prize: "Free dev kits + pitch at WT Conference or HANNOVER MESSE"
+  categories:
+    - competition
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - wearable
+    - iot
+    - startup
+  note: "Free entry for startups, scaleups and SMEs. The top 12 wearable finalists present at the WT Wearable Technologies Conference, Americas 2027."
+
+- id: emotion-in-motion-2027
+  title: "Emotion in Motion"
+  full_name: "Emotion in Motion: Robotics Design Challenge with Renesas and Arduino"
+  organizer: "Hackster / Renesas / Arduino"
+  url: "https://www.hackster.io/contests/emotion-in-motion"
+  deadline: "2027-06-27 23:59"
+  timezone: "US/Pacific"
+  prize: "$14,000+ + 500 free Arduino UNO R4 WiFi boards"
+  categories:
+    - competition
+  format: "online"
+  platform: "hackster"
+  tags:
+    - hardware
+    - robotics
+  note: "Build something that shows emotion through motion on an Arduino UNO R4. Apply for a free board by Jan 10."
+
+- id: aqx-sports-data-bowl-5-2027
+  title: "AQX Sports Analytics Data Bowl 5.0"
+  full_name: "AQX Sports Analytics Data Bowl 5.0"
+  organizer: "AQX Analytics"
+  url: "https://aqxanalyticsfive.devpost.com/"
+  deadline: "2027-01-05 23:59"
+  timezone: "US/Eastern"
+  start_date: "2026-12-20"
+  end_date: "2027-01-05"
+  categories:
+    - competition
+  format: "online"
+  platform: "devpost"
+  tags:
+    - sports-analytics
+    - students
+  note: "Free, open-source data bowl for students: build an analytics project on any professional sport. Check Devpost for the exact closing hour."
+
+- id: phystech-2027
+  title: "PhysTech 2027"
+  full_name: "PhysTech 2027: Physical Activity and Technology Hack Day"
+  organizer: "Binnovative"
+  url: "https://phystech2027.devpost.com/"
+  deadline: "2027-06-26 23:59"
+  timezone: "US/Eastern"
+  start_date: "2026-11-04"
+  end_date: "2027-06-26"
+  categories:
+    - competition
+  format: "online"
+  platform: "devpost"
+  tags:
+    - physical-activity
+    - health-tech
+  note: "Online hack day on physical activity and technology. Check Devpost for the exact closing hour."
