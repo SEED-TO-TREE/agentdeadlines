@@ -3385,3 +3385,160 @@
     - mcp
     - aws
   note: "Bring Partner Central agents and automations into the tools partner teams already use, via the Partner Central MCP server and APIs."
+
+- id: nebius-ai-builder-2027
+  title: "Nebius AI Builder Hackathon"
+  full_name: "Nebius AI Builder Hackathon: Built on NVIDIA accelerated computing"
+  organizer: "Nebius"
+  url: "https://nebiusaibuilderhackathon.devpost.com/"
+  deadline: "2027-03-11 12:00"
+  timezone: "US/Pacific"
+  start_date: "2026-12-18"
+  end_date: "2027-03-11"
+  prize: "$50,000"
+  categories:
+    - hackathon
+  format: "online"
+  platform: "devpost"
+  tags:
+    - agent
+    - LLM
+    - nvidia
+  note: "Build or substantially improve an AI app that uses Nebius AI Cloud or Token Factory. $20K / $15K / $10K plus $5K for best use of NVIDIA."
+
+- id: clickhouse-data-for-good-2027
+  title: "Data for Good Work"
+  full_name: "Data for Good Work: Global Online Hackathon by ClickHouse, AWS and Langfuse"
+  organizer: "ClickHouse, AWS & Langfuse"
+  url: "https://globalhackathon.clickhouse.com/"
+  deadline: "2027-02-05 23:59"
+  timezone: "AoE"
+  start_date: "2027-01-04"
+  end_date: "2027-02-05"
+  prize: "AWS Summit trip or $5,000 per region (4) + cash prizes"
+  categories:
+    - hackathon
+  format: "online"
+  platform: "independent"
+  tags:
+    - LLM
+    - data
+    - social-good
+  note: "Solve a real problem for people outside tech with ClickHouse, AWS and Langfuse. 18+ and a customer of any one of the three. Apply early: approval takes up to 72 hours."
+
+- id: flyio-hackmas-2026
+  title: "Fly.io Hack-mas 2026"
+  full_name: "Fly.io Hack-mas 2026: Build a personal agent"
+  organizer: "Fly.io"
+  url: "https://fly.io/hackmas/"
+  deadline: "2027-01-01 23:59"
+  timezone: "US/Pacific"
+  start_date: "2026-12-26"
+  end_date: "2027-01-01"
+  prize: "$5,000 + partner prizes"
+  categories:
+    - hackathon
+  format: "online"
+  platform: "independent"
+  tags:
+    - agent
+    - personal-agent
+    - sandbox
+  note: "Build a personal agent that runs on a Sprite and uses at least one Sprites connector. Compute is covered by the free plan."
+
+- id: virtax-holiday-hackathon-2026
+  title: "Virtax Holiday Hackathon"
+  full_name: "Virtax Holiday Hackathon by boxd"
+  organizer: "boxd"
+  url: "https://virtax.dev/hackathon/"
+  deadline: "2027-01-02 23:59"
+  timezone: "CET"
+  start_date: "2026-12-21"
+  end_date: "2027-01-02"
+  prize: "$15,000"
+  categories:
+    - hackathon
+  format: "online"
+  platform: "independent"
+  tags:
+    - agent-infrastructure
+    - sandbox
+    - linux
+  note: "Build apps, AI sandboxes, SDKs or integrations on the virtax microVM platform. Teams of 1 to 4; bring your own Linux server."
+
+- id: future-agi-hacks-2027
+  title: "Future AGI Hacks"
+  full_name: "Future AGI Hacks: Online Global Hackathon by Geek Room and Future AGI"
+  organizer: "Geek Room & Future AGI"
+  url: "https://spaces.geekroom.co.in/hackathons/future-agi-hacks"
+  deadline: "2026-12-31 23:59"
+  timezone: "Asia/Kolkata"
+  start_date: "2026-12-15"
+  end_date: "2027-01-16"
+  prize: "$5,000"
+  categories:
+    - hackathon
+  format: "online"
+  platform: "independent"
+  tags:
+    - agent
+    - evaluation
+  note: "Build an AI agent and use Future AGI to show how reliable it is. Deadline shown is registration; projects are due Jan 7. Open to any country, teams of 1 to 4."
+
+- id: aicd-global-app-agent-2027
+  title: "AICD Global Hackathon 2027"
+  full_name: "AICD Global Hackathon 2027: App + Agent"
+  organizer: "AI Community Days"
+  url: "https://aicommunitydays.ai/hackathon"
+  deadline: "2027-01-05 23:59"
+  timezone: "Europe/Paris"
+  start_date: "2027-01-16"
+  end_date: "2027-04-24"
+  prize: "Trophy and certificates (no cash prize announced)"
+  categories:
+    - hackathon
+  format: "online"
+  platform: "independent"
+  tags:
+    - agent
+    - app
+  note: "Country rounds (South Korea included), then continental and global finals. Ten teams per country give a live 20-minute demo of an app and its AI agent."
+
+- id: callin-io-hackathon-2027-01
+  title: "Callin.io Hackathon"
+  full_name: "Callin.io Hackathon: January 2027 Edition"
+  organizer: "Callin.io"
+  url: "https://callin.io/hackathon"
+  deadline: "2027-01-07 23:59"
+  timezone: "Europe/Rome"
+  start_date: "2027-01-08"
+  end_date: "2027-01-10"
+  prize: "$1,000 cash + $1,500 credits"
+  categories:
+    - hackathon
+  format: "online"
+  platform: "independent"
+  tags:
+    - agent
+    - voice
+  note: "48 hours to build AI phone agents that hold up on real calls. Deadline shown is registration; projects are due Jan 10. A new edition starts about every 60 days."
+
+- id: kiwoom-ai-trading-agent-2027
+  title: "Kiwoom AI Trading Agent Hackathon"
+  full_name: "제1회 키움증권 AI 트레이딩 에이전트 해커톤"
+  organizer: "Kiwoom Securities"
+  url: "https://openapi.kiwoom.com/m/hackathon/hackathonIntro?dummyVal=0"
+  deadline: "2027-01-22 23:59"
+  timezone: "Asia/Seoul"
+  start_date: "2027-02-13"
+  end_date: "2027-02-14"
+  prize: "₩10M total"
+  categories:
+    - hackathon
+  format: "in-person"
+  platform: "independent"
+  tags:
+    - agent
+    - finance
+    - korea
+  note: "Students at Korean universities only (graduates not eligible). Apply with a proposal, no code needed; 10 teams reach the 24-hour final. LLM credits provided."

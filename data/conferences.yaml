@@ -165,7 +165,7 @@
   full_name: "ACM SIGKDD Conference on Knowledge Discovery and Data Mining 2027 — Research Track, Cycle 2"
   organizer: "ACM SIGKDD"
   url: "https://kdd2027.kdd.org/research-track-call-for-papers/"
-  deadline: "2027-02-08 23:59"
+  deadline: "2027-01-25 23:59"
   timezone: "AoE"
   start_date: "2027-08-01"
   end_date: "2027-08-05"
@@ -176,8 +176,7 @@
   tags:
     - data-mining
     - graphs
-  estimated: true
-  note: "CFP says February 2027 without an exact day; date projected from past cycles. San Jose, CA."
+  note: "Abstract Jan 18. San Jose, CA."
 
 - id: interspeech-2027
   title: "Interspeech 2027"
@@ -201,9 +200,11 @@
   title: "UAI 2027"
   full_name: "Conference on Uncertainty in Artificial Intelligence 2027"
   organizer: "AUAI"
-  url: "https://www.auai.org/"
+  url: "https://www.auai.org/uai2027/"
   deadline: "2027-02-12 23:59"
   timezone: "AoE"
+  start_date: "2027-08-16"
+  end_date: "2027-08-20"
   categories:
     - ml
   format: "in-person"
@@ -212,7 +213,7 @@
     - probabilistic-ML
     - uncertainty
   estimated: true
-  note: "Date from aggregators; confirm on the UAI site."
+  note: "Deadline from aggregators; not on the UAI site yet. Toronto, Canada."
 
 - id: iros-2027
   title: "IROS 2027"
@@ -236,7 +237,7 @@
   full_name: "IEEE/CVF International Conference on Computer Vision 2027"
   organizer: "IEEE/CVF"
   url: "https://iccv.thecvf.com/Conferences/2027/Dates"
-  deadline: "2027-03-08 23:59"
+  deadline: "2027-03-11 23:59"
   timezone: "AoE"
   start_date: "2027-10-03"
   end_date: "2027-10-07"
@@ -246,8 +247,7 @@
   platform: "openreview"
   tags:
     - vision
-  estimated: true
-  note: "Abstract ~Mar 1. Conference dates official; paper deadlines projected from ICCV 2025."
+  note: "Paper enrollment Mar 4; supplementary Mar 18."
 
 - id: ecai-2027
   title: "ECAI 2027"
@@ -487,14 +487,15 @@
   url: "https://conferences.miccai.org/2027/en/"
   deadline: "2027-02-25 23:59"
   timezone: "US/Pacific"
+  start_date: "2027-09-27"
+  end_date: "2027-10-01"
   categories:
     - cv
   format: "in-person"
   platform: "independent"
   tags:
     - medical-imaging
-  estimated: true
-  note: "Projected from recent cycles (late February, with an intention-to-submit step about two weeks earlier); dates not posted yet. Auckland, New Zealand."
+  note: "Abstract registration (intention to submit) Feb 11. Auckland, New Zealand."
 
 - id: cec-2027
   title: "IEEE CEC 2027"
