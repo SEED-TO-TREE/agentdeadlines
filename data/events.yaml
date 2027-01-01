@@ -3406,6 +3406,26 @@
     - nvidia
   note: "Build or substantially improve an AI app that uses Nebius AI Cloud or Token Factory. $20K / $15K / $10K plus $5K for best use of NVIDIA."
 
+- id: speed-demon-ii-2027
+  title: "Speed Demon II: Golden Gate Grand Prix"
+  full_name: "Speed Demon Part II: Golden Gate Grand Prix, a free online code optimisation hackathon"
+  organizer: "Hackathon Raptors"
+  url: "https://speeddemon.dev/2027/?utm_source=agentdeadlines"
+  deadline: "2027-01-30 15:00"
+  timezone: "UTC"
+  start_date: "2027-01-29"
+  end_date: "2027-02-01"
+  prize: "$2,000 cash + partner prizes"
+  categories:
+    - hackathon
+  format: "online"
+  platform: "independent"
+  tags:
+    - agent
+    - coding-agents
+    - performance
+  note: "Teams of 1 to 4 and their AI coding agents make Lua, Perl, Tcl and 33 more languages fast, with no JIT and no native compiler. Every push sets the speed of the team's car in a 48-hour live 3D race, and the Constructors' board ranks AI agents side by side. Push a valid run before the green flag, 30 Jan 15:00 UTC. Free."
+
 - id: clickhouse-data-for-good-2027
   title: "Data for Good Work"
   full_name: "Data for Good Work: Global Online Hackathon by ClickHouse, AWS and Langfuse"
